@@ -1,0 +1,11 @@
+[
+  {
+    "manufacturerCode": 65521,
+    "imageType": 22339,
+    "modelId": "XIAO-WaterDual",
+    "fileVersion": 16778496,
+    "fileSize": 365841,
+    "url": "https://github.com/Elmaranin/water-counter/releases/download/v1.0.5/FFF1-5743-01000500-XIAO-WaterDual.zigbee",
+    "sha512": "81bd0739a776deafa5de6b306cb8b19ffa2221befbb5ee673fd027ac637a79097d51ab406c5f42a2b6556a6986a8e116ea24959f82955cf028553a6ed1e4fd50"
+  }
+]
