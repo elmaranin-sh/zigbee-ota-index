@@ -7,5 +7,14 @@
     "fileSize": 366277,
     "url": "https://github.com/elmaranin-sh/water-counter/releases/download/v1.0.8/FFF1-5743-01000800-XIAO-WaterDual.zigbee",
     "sha512": "7fa17d1e04b489b86857b37e9c2b678ef1f90d5cbf6aa57ea7d8750988b5179fae1a98dc5fa0bf2900d1d05e5877fb09a3a40ad21094e5e20824b89fbeb2a4ba"
+  },
+  {
+    "manufacturerCode": 65521,
+    "imageType": 16964,
+    "modelId": "BathDoor-E73",
+    "fileVersion": 16843520,
+    "fileSize": 322957,
+    "url": "https://github.com/elmaranin-sh/bathroom-door/releases/download/v1.1.3/FFF1-4244-01010300-BathDoor-E73.zigbee",
+    "sha512": "1453019a9d1e7d4e1bfa6e4022d2eabfa41eafea454c79c09bde33469a6dffe6bc21a52109481b38ac9de4e0036ec06d1f3d77d85f02af58bf44dd7a4b350bac"
   }
 ]

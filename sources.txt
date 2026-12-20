@@ -1,1 +1,2 @@
 https://github.com/Elmaranin/water-counter/releases/latest/download/index.json
+https://github.com/elmaranin-sh/bathroom-door/releases/latest/download/index.json
