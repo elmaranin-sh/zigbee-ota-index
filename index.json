@@ -12,9 +12,9 @@
     "manufacturerCode": 65521,
     "imageType": 16964,
     "modelId": "BathDoor-E73",
-    "fileVersion": 16844544,
-    "fileSize": 326369,
-    "url": "https://github.com/elmaranin-sh/bathroom-door/releases/download/v1.1.7/FFF1-4244-01010700-BathDoor-E73.zigbee",
-    "sha512": "8ef2b7b810760087b7e10be0507b8e29cc280be9b321f2dcc7d51204319b3c5c1480303d71d38264994743e83305d1fc03bbce2731adc8d4ff8ab2a5a895dac3"
+    "fileVersion": 16844800,
+    "fileSize": 326714,
+    "url": "https://github.com/elmaranin-sh/bathroom-door/releases/download/v1.1.8/FFF1-4244-01010800-BathDoor-E73.zigbee",
+    "sha512": "2111cc8678cff3380b6fa0a352117858fc004754ee1b46931da43f4cc796dc1398f520e395190bba3eea6318be504cb356a139abefe100a5c5ed7a05d3ff0f0d"
   }
 ]
